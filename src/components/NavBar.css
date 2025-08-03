@@ -1,0 +1,36 @@
+.navbar {
+  padding: 25px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #000000;
+}
+
+.navbar-label {
+  padding-right: 35px;
+  font-size: 12px;
+  text-decoration: none;
+  color: #ffffff;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  transition: color 0.5s;
+}
+
+.navbar-label:hover {
+  color: #C0392B;
+}
+
+.labels {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+}
+
+.brand {
+  font-family: 'Agustina', sans-serif;
+  font-size: 24px;
+  color: #ffffff;
+}

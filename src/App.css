@@ -1,0 +1,15 @@
+.home-body {
+  width: 100vw;
+  background-color: #000000;
+}
+
+.title {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 100;
+  font-size: 40px;
+  color: #ffffff;
+}
+
+.subtitle {
+  color: #ffffff;
+}

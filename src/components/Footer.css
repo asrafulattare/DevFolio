@@ -1,0 +1,15 @@
+.foot {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 2vh 0;
+  font-size: 12px;
+  color: #ffffff;
+}
+
+.tech-name {
+  font-size: 12px;
+  text-decoration: none;
+  margin-left: 5px;
+}

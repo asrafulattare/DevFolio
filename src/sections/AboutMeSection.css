@@ -1,0 +1,154 @@
+.about-me-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+}
+
+.play-icon {
+  color: #C0392B;
+}
+
+.about-section-body {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  margin-top: 50px;
+  width: 100%;
+}
+
+.profile-picture {
+  background-image: url('/images/photos/colored.png');
+  background-size: cover;
+  height: 700px;
+  width: 450px;
+  margin-right: 100px;
+}
+
+.about-details {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  width: 750px;
+}
+
+.intro-label {
+  font-size: 18px;
+}
+
+.intro-heading {
+  margin: 15px 0;
+  font-size: 20px;
+  color: #ffffff;
+}
+
+.intro-details {
+  line-height: 3vh;
+  word-spacing: 1.5px;
+  color: #d3d3d3;
+}
+
+.divider {
+  height: 1px;
+  width: 100%;
+  margin: 2vh 0;
+  background-color: #d3d3d3;
+}
+
+.tech-label {
+  font-size: 12px;
+}
+
+.tech-stack {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+.tech-item {
+  margin-right: 12px;
+  margin-left: 5px;
+  font-size: 14px;
+  color: #ffffff;
+}
+
+.personal-label {
+  font-weight: bold;
+  font-size: 12px;
+  color: #ffffff;
+}
+
+.personal-value {
+  font-size: 12px;
+  color: #ffffff;
+}
+
+.personal-row {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.work-row {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Media Queries */
+@media screen and (max-width: 1350px) {
+  .profile-picture {
+    max-height: 100%;
+    margin: 0 50px;
+  }
+  
+  .about-details {
+    width: 45vw;
+  }
+}
+
+@media screen and (max-width: 1100px) {
+  .profile-picture {
+    max-height: 80%;
+    width: 400px;
+    margin: 0 30px;
+  }
+  
+  .about-details {
+    width: 45vw;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .about-me-section {
+    padding-top: 3vh;
+    padding-right: 0;
+  }
+  
+  .about-section-body {
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+  }
+  
+  .profile-picture {
+    background-image: url('/images/photos/mobile.png');
+    background-size: cover;
+    width: 250px;
+    height: 250px;
+  }
+  
+  .about-details {
+    width: 80%;
+    margin-top: 40px;
+  }
+}
