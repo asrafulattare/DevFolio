@@ -2,7 +2,11 @@ import React from 'react'
 import AppButton from './AppButton'
 import './NavBar.css'
 
-const NavBar: React.FC = () => {
+interface NavBarProps {
+  onOpenAdmin?: () => void
+}
+
+const NavBar: React.FC<NavBarProps> = ({ onOpenAdmin }) => {
   return (
     <section className="navbar">
       <div>
@@ -30,6 +34,11 @@ const NavBar: React.FC = () => {
           label="RESUME"
           href="https://drive.google.com/drive/u/0/folders/1E6NxJlmnW2lTYTszcbODdpXiPFYe_kBM"
         />
+        {onOpenAdmin && (
+          <button onClick={onOpenAdmin} className="admin-btn" title="Admin Panel">
+            ⚙️ Admin
+          </button>
+        )}
       </div>
     </section>
   )
